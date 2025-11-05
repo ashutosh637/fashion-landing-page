@@ -1,5 +1,5 @@
 # 🧥 Stylish Jacket
-
+A front-end practice project
 A modern glassmorphism-style landing page for a stylish jacket.  
 Built using **HTML**, **CSS**, and **JavaScript**, with a dark mode toggle and responsive design.
 
